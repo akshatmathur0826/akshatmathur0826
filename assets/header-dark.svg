@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/><stop offset="0.55" stop-color="#151a3a"/><stop offset="1" stop-color="#2a1145"/>
+    </linearGradient>
+    <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7dd3fc"/><stop offset="0.5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-0.5 0;0.5 0;-0.5 0" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="orbA"><stop offset="0" stop-color="#38bdf8" stop-opacity="0.55"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
+    <radialGradient id="orbB"><stop offset="0" stop-color="#c084fc" stop-opacity="0.5"/><stop offset="1" stop-color="#c084fc" stop-opacity="0"/></radialGradient>
+    <radialGradient id="orbC"><stop offset="0" stop-color="#f472b6" stop-opacity="0.35"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.045"/>
+    </pattern>
+    <clipPath id="clip"><rect width="1000" height="300" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1000" height="300" fill="url(#bg)"/>
+    <rect width="1000" height="300" fill="url(#grid)"/>
+    <circle cx="140" cy="60" r="220" fill="url(#orbA)">
+      <animate attributeName="cx" values="140;220;140" dur="14s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="60;120;60" dur="11s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="860" cy="250" r="260" fill="url(#orbB)"><animate attributeName="cx" values="860;760;860" dur="16s" repeatCount="indefinite"/></circle>
+    <circle cx="620" cy="-20" r="180" fill="url(#orbC)"><animate attributeName="cy" values="-20;40;-20" dur="12s" repeatCount="indefinite"/></circle>
+    <g fill="#e0e7ff">
+      <circle cx="36" cy="250" r="2" opacity="0.6"><animate attributeName="cy" values="250;210;250" dur="6s" repeatCount="indefinite"/></circle>
+      <circle cx="300" cy="40" r="1.6" opacity="0.5"><animate attributeName="opacity" values="0.1;0.7;0.1" dur="4s" repeatCount="indefinite"/></circle>
+      <circle cx="930" cy="60" r="2.2" opacity="0.6"><animate attributeName="cy" values="60;90;60" dur="7s" repeatCount="indefinite"/></circle>
+      <circle cx="720" cy="270" r="1.8" opacity="0.5"><animate attributeName="opacity" values="0.7;0.1;0.7" dur="5s" repeatCount="indefinite"/></circle>
+      <circle cx="470" cy="275" r="1.5" opacity="0.4"><animate attributeName="cy" values="275;250;275" dur="8s" repeatCount="indefinite"/></circle>
+    </g>
+    <polyline points="700,275 735,262 770,268 805,240 840,248 875,215 910,222 945,190"
+      fill="none" stroke="url(#txt)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"
+      stroke-dasharray="320" stroke-dashoffset="320">
+      <animate attributeName="stroke-dashoffset" values="320;0;0;320" keyTimes="0;0.4;0.85;1" dur="7s" repeatCount="indefinite"/>
+    </polyline>
+    <text x="68" y="128" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="64" font-weight="800" fill="url(#txt)" letter-spacing="-1">Akshat Mathur</text>
+    <text x="70" y="172" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="22" fill="#cbd5e1">Data Engineering · Machine Learning · Computer Vision · Mobile Development</text>
+    <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" fill="#e2e8f0">
+      <rect x="70" y="200" width="418" height="34" rx="17" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.15"/>
+      <text x="90" y="222">🎓 Master of Computer Science · University of Sydney</text>
+      <rect x="500" y="200" width="174" height="34" rx="17" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.15"/>
+      <text x="520" y="222">📍 Sydney, Australia</text>
+    </g>
+  </g>
+</svg>
