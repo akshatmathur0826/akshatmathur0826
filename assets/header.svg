@@ -46,14 +46,13 @@
       stroke-dasharray="320" stroke-dashoffset="320">
       <animate attributeName="stroke-dashoffset" values="320;0;0;320" keyTimes="0;0.4;0.85;1" dur="7s" repeatCount="indefinite"/>
     </polyline>
-    <text x="70" y="98" font-family="'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="18" fill="#93c5fd" opacity="0.9">~/akshat $ whoami</text>
-    <text x="68" y="162" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="64" font-weight="800" fill="url(#txt)" letter-spacing="-1">Akshat Mathur</text>
-    <text x="70" y="204" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="22" fill="#cbd5e1">Data Engineering · Machine Learning · Computer Vision · Mobile</text>
+    <text x="68" y="128" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="64" font-weight="800" fill="url(#txt)" letter-spacing="-1">Akshat Mathur</text>
+    <text x="70" y="172" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="22" fill="#cbd5e1">Data Engineering · Machine Learning · Computer Vision · Mobile Development</text>
     <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" fill="#e2e8f0">
-      <rect x="70" y="228" width="196" height="32" rx="16" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.15"/>
-      <text x="90" y="249">🎓 University of Sydney</text>
-      <rect x="278" y="228" width="172" height="32" rx="16" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.15"/>
-      <text x="298" y="249">📍 Sydney, Australia</text>
+      <rect x="70" y="200" width="418" height="34" rx="17" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.15"/>
+      <text x="90" y="222">🎓 Master of Computer Science · University of Sydney</text>
+      <rect x="500" y="200" width="174" height="34" rx="17" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.15"/>
+      <text x="520" y="222">📍 Sydney, Australia</text>
     </g>
   </g>
 </svg>
