@@ -17,6 +17,17 @@ akshat = {
 }
 ```
 
+## 📄 Publications
+
+- **A Self-mirroring Avatar for Real-Time Vision-Based Fatigue Detection and Feedback in Strength Training**<br/>
+  <sub>**Akshat Mathur**, Katia Bourahmoune, Karlos Ishac · *ACM VRST 2026* · [DOI](https://doi.org/10.1145/3822517.3849957)</sub>
+- **Augmented Athlete: Real-Time Fatigue Detection and Embodied Avatar Coaching in Strength Training**<br/>
+  <sub>**Akshat Mathur**, Katia Bourahmoune, Karlos Ishac · *ACM Augmented Humans 2026* · [DOI](https://doi.org/10.1145/3795011.3797352)</sub>
+- **Personality Matters: Evaluating Avatar Personas as Social Interfaces for Japanese Language Learning**<br/>
+  <sub>Wenxi Ma, Zhenyu Li, **Akshat Mathur**, Katia Bourahmoune, Karlos Ishac · *ACM Augmented Humans 2026* · [DOI](https://doi.org/10.1145/3795011.3797362)</sub>
+
+<sub>All papers on <a href="https://scholar.google.com/citations?user=QtfPpagAAAAJ&hl=en">Google Scholar</a></sub>
+
 ## 🚀 Featured projects
 
 <sub>Click a card to open the code, or expand <b>How it works</b> for the details.</sub>
@@ -25,7 +36,7 @@ akshat = {
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/akshatmathur0826/fatigueDetectionInSportPlayers"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-augmented-athlete-light.svg"/><img src="assets/card-augmented-athlete-dark.svg" width="100%" alt="Augmented Athlete"/></picture></a>
-<details><summary><b>How it works</b></summary><ul><li>An OAK-D Pro Wide stereo camera streams colour and depth; MediaPipe Pose finds the body landmarks in each frame.</li><li>Landmarks are lifted to 3D using Kalman-filtered depth, then joint modules track shoulder, elbow, trunk and squat (knee, hip) angles.</li><li>Reps are segmented automatically and a fatigue score is computed from the last three completed reps.</li><li>An avatar coach adapts its posture and breathing to your fatigue, with a pacing bell and an optional health bar.</li><li>Built for a user study comparing three feedback conditions (baseline, health bar, adaptive avatar); every rep is logged.</li></ul><p><a href="https://github.com/akshatmathur0826/fatigueDetectionInSportPlayers">Code</a></p></details>
+<details><summary><b>How it works</b></summary><ul><li>An OAK-D Pro Wide stereo camera streams colour and depth; MediaPipe Pose finds the body landmarks in each frame.</li><li>Landmarks are lifted to 3D using Kalman-filtered depth, then joint modules track shoulder, elbow, trunk and squat (knee, hip) angles.</li><li>Reps are segmented automatically and a fatigue score is computed from the last three completed reps.</li><li>An avatar coach adapts its posture and breathing to your fatigue, with a pacing bell and an optional health bar.</li><li>Evaluated in a 16-participant user study comparing three feedback conditions (baseline, health bar, adaptive avatar).</li><li>Published at ACM Augmented Humans 2026 and ACM VRST 2026 (see Publications above).</li></ul><p><a href="https://github.com/akshatmathur0826/fatigueDetectionInSportPlayers">Code</a></p></details>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/akshatmathur0826/clearance"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-clearance-light.svg"/><img src="assets/card-clearance-dark.svg" width="100%" alt="Clearance"/></picture></a>
