@@ -8,6 +8,11 @@
   <a href="https://akshatmathur0826.github.io"><picture><source media="(prefers-color-scheme: light)" srcset="assets/button-light.svg"/><img src="assets/button-dark.svg" width="380" alt="Explore my interactive portfolio"/></picture></a>
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/akshat-mathur26/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://scholar.google.com/citations?user=QtfPpagAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar"/></a>
+</p>
+
 ## 👋 About me
 
 ```python
