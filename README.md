@@ -1,7 +1,7 @@
 <a href="https://akshatmathur0826.github.io"><picture><source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg"/><img src="assets/header-dark.svg" width="100%" alt="Akshat Mathur: Data Engineering, Machine Learning, Computer Vision, Mobile Development"/></picture></a>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=700&height=40&lines=Building+data+pipelines+that+don't+break;Teaching+cameras+to+spot+fatigue;Recommending+things+people+actually+want;Shipping+mobile+apps+with+React+Native" alt="Typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=700&height=40&lines=Software+engineer+%26+AI+researcher;Shipping+full-stack+products,+end+to+end;Turning+depth+cameras+into+real-time+coaches;Taking+ML+from+prototype+to+publication" alt="Typing intro"/>
 </p>
 
 <p align="center">
