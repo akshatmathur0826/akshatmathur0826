@@ -15,5 +15,5 @@
       <animate attributeName="x" values="-140;520;520" keyTimes="0;0.5;1" dur="3.5s" repeatCount="indefinite"/>
     </rect>
   </g>
-  <text x="210" y="40" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#ffffff">✨ Explore my interactive portfolio →</text>
+  <text x="210" y="40" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#ffffff">View my portfolio →</text>
 </svg>

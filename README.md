@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://akshatmathur0826.github.io"><picture><source media="(prefers-color-scheme: light)" srcset="assets/button-light.svg"/><img src="assets/button-dark.svg" width="380" alt="Explore my interactive portfolio"/></picture></a>
+  <a href="https://akshatmathur0826.github.io"><picture><source media="(prefers-color-scheme: light)" srcset="assets/button-light.svg"/><img src="assets/button-dark.svg" width="380" alt="View my portfolio"/></picture></a>
 </p>
 
 <p align="center">
