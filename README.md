@@ -1,4 +1,4 @@
-<a href="https://akshatmathur0826.github.io"><img src="assets/header.svg" width="100%" alt="Akshat Mathur, full-stack software engineer"/></a>
+<a href="https://akshatmathur0826.github.io"><img src="assets/banner.svg" width="100%" alt="Akshat Mathur, full-stack software engineer"/></a>
 
 <a href="https://akshatmathur0826.github.io"><img src="assets/button-portfolio.svg" width="150" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/akshat-mathur26/"><img src="assets/button-linkedin.svg" width="150" alt="LinkedIn"/></a>
