@@ -15,8 +15,6 @@ Now extending that experience into applied AI and computer vision, with three pe
 <a href="https://github.com/akshatmathur0826/recsys"><img src="assets/card-recsys.svg" width="415" alt="Top Rated, Really?: shows why the highest-rated films are the wrong ones to recommend"/></a>
 <a href="https://github.com/akshatmathur0826/groceryAgent"><img src="assets/card-grocery-agent.svg" width="415" alt="Grocery Agent: reads handwritten lists and predicts what is about to run out"/></a>
 
-[Open Top Rated, Really? in the browser](https://recsys-topaz.vercel.app). Clearance was built by a team of four.
-
 <sub>Earlier work: <a href="https://github.com/akshatmathur0826/eatezy">EatEzy</a>, food ordering for shopping malls (2023–2024), and <a href="https://github.com/akshatmathur0826/Data-Visualization-using-ReactJS">Sensor data charts</a> (2021)</sub>
 
 ### Papers
