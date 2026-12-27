@@ -1,6 +1,8 @@
 <a href="https://akshatmathur0826.github.io"><img src="assets/header.svg" width="100%" alt="Akshat Mathur, full-stack software engineer"/></a>
 
-**[Portfolio](https://akshatmathur0826.github.io)** &nbsp;&nbsp; **[LinkedIn](https://www.linkedin.com/in/akshat-mathur26/)** &nbsp;&nbsp; **[Google Scholar](https://scholar.google.com/citations?user=QtfPpagAAAAJ&hl=en)**
+<a href="https://akshatmathur0826.github.io"><img src="assets/button-portfolio.svg" width="150" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/akshat-mathur26/"><img src="assets/button-linkedin.svg" width="150" alt="LinkedIn"/></a>
+<a href="https://scholar.google.com/citations?user=QtfPpagAAAAJ&hl=en"><img src="assets/button-google-scholar.svg" width="150" alt="Google Scholar"/></a>
 
 Full-stack software engineer with three years at Verizon, delivering enterprise platforms from design to production across infrastructure, analytics and automation.
 
@@ -8,22 +10,14 @@ Now extending that experience into applied AI and computer vision, with three pe
 
 ### Projects
 
-**[Augmented Athlete](https://github.com/akshatmathur0826/fatigueDetectionInSportPlayers)**<br/>
-Real-time coaching system that detects fatigue during strength training using cameras alone, with no wearables. Runs at 45–60 FPS and was tested with 16 people.<br/>
-`Python` `OpenCV` `MediaPipe` `DepthAI`
+<a href="https://github.com/akshatmathur0826/fatigueDetectionInSportPlayers"><img src="assets/card-augmented-athlete.svg" width="415" alt="Augmented Athlete: real-time coach that detects training fatigue from camera video alone"/></a>
+<a href="https://github.com/akshatmathur0826/clearance"><img src="assets/card-clearance.svg" width="415" alt="Clearance: measures ramps and doorways by phone, so wheelchair users know before they go"/></a>
+<a href="https://github.com/akshatmathur0826/recsys"><img src="assets/card-recsys.svg" width="415" alt="Top Rated, Really?: shows why the highest-rated films are the wrong ones to recommend"/></a>
+<a href="https://github.com/akshatmathur0826/groceryAgent"><img src="assets/card-grocery-agent.svg" width="415" alt="Grocery Agent: reads handwritten lists and predicts what is about to run out"/></a>
+<a href="https://github.com/akshatmathur0826/eatezy"><img src="assets/card-eatezy.svg" width="415" alt="EatEzy: food ordering for shopping malls, with customer and restaurant apps"/></a>
+<a href="https://github.com/akshatmathur0826/Data-Visualization-using-ReactJS"><img src="assets/card-sensor-charts.svg" width="415" alt="Sensor data charts: air-quality and wind readings, charted device by device"/></a>
 
-**[Clearance](https://github.com/akshatmathur0826/clearance)**<br/>
-Tells wheelchair users whether they can get through the door before they travel. Measures ramps and doorways with a phone and puts the real numbers on a shared map. Built by a team of four.<br/>
-`React Native` `Expo` `TypeScript` `Firebase`
-
-**[Top Rated, Really?](https://github.com/akshatmathur0826/recsys)** ([open the app](https://recsys-topaz.vercel.app))<br/>
-Compares popularity, content-based and machine-learning recommenders on a million film ratings and a music catalogue.<br/>
-`Python` `Jupyter` `React` `Vite`
-
-**More**
-- [Grocery Agent](https://github.com/akshatmathur0826/groceryAgent): reads handwritten shopping lists and predicts what is about to run out
-- [EatEzy](https://github.com/akshatmathur0826/eatezy): food ordering for shopping malls, with customer and restaurant apps ([open the app](https://eatezy.vercel.app), [backend](https://github.com/akshatmathur0826/eatezyBackend))
-- [Sensor data charts](https://github.com/akshatmathur0826/Data-Visualization-using-ReactJS): air-quality and wind readings charted by device ([open the app](https://data-visualization-using-react-js1.vercel.app/))
+Try them in the browser: [Top Rated, Really?](https://recsys-topaz.vercel.app), [EatEzy](https://eatezy.vercel.app), [Sensor data charts](https://data-visualization-using-react-js1.vercel.app/). Clearance was built by a team of four.
 
 ### Papers
 
@@ -33,10 +27,10 @@ Compares popularity, content-based and machine-learning recommenders on a millio
 
 ### Skills
 
-| | |
-|:--|:--|
-| **Languages** | TypeScript, Python, JavaScript, Java, C#, C++, SQL |
-| **Web and mobile** | React, Redux, Angular, Node.js, NestJS, GraphQL, React Native, Flask, Spring Boot |
-| **Computer vision and ML** | OpenCV, MediaPipe, DepthAI, Kalman filtering, scikit-learn, spaCy, LangChain |
-| **Data** | PostgreSQL, SQL Server, Elasticsearch, Firebase, Prisma |
-| **Delivery** | Docker, Jenkins, Ansible, Jest, Git, Vercel |
+<table>
+<tr><td><b>Languages</b></td><td>TypeScript, Python, JavaScript, Java, C#, C++, SQL</td></tr>
+<tr><td><b>Web and mobile</b></td><td>React, Redux, Angular, Node.js, NestJS, GraphQL, React Native, Flask, Spring Boot</td></tr>
+<tr><td><b>Computer vision and ML</b></td><td>OpenCV, MediaPipe, DepthAI, Kalman filtering, scikit-learn, spaCy, LangChain</td></tr>
+<tr><td><b>Data</b></td><td>PostgreSQL, SQL Server, Elasticsearch, Firebase, Prisma</td></tr>
+<tr><td><b>Delivery</b></td><td>Docker, Jenkins, Ansible, Jest, Git, Vercel</td></tr>
+</table>
