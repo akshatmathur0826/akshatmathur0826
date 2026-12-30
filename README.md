@@ -4,7 +4,7 @@
 <a href="https://www.linkedin.com/in/akshat-mathur26/"><img src="assets/button-linkedin.svg" width="150" alt="LinkedIn"/></a>
 <a href="https://scholar.google.com/citations?user=QtfPpagAAAAJ&hl=en"><img src="assets/button-google-scholar.svg" width="150" alt="Google Scholar"/></a>
 
-Full-stack software engineer with three years at Verizon, delivering enterprise platforms from design to production across infrastructure, analytics and automation.
+Software engineer with three years at Verizon, delivering enterprise platforms from design to production across infrastructure, analytics, and automation.
 
 Now extending that experience into applied AI and computer vision, with three peer-reviewed ACM publications and a Master of Computer Science in Data Science and AI underway.
 
